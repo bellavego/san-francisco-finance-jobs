@@ -1,6 +1,6 @@
 # San Francisco Finance Jobs
 
-**61 open roles at 36 employers** · updated December 22, 2026
+**61 open roles at 36 employers** · updated December 23, 2026
 
 Every open finance role in San Francisco: investment banks, asset managers, growth equity and venture-adjacent finance.
 
@@ -8,7 +8,7 @@ Every row is read from the employer's own careers site, not a repost aggregator,
 
 **Most openings right now:** Financial Technology Partners (7), BlackRock (4), TD Securities (3), FPA Multifamily (2), PJT Partners (2), Goldman Sachs (2), Moelis (2), JPMorgan Chase (2)
 
-**5 of these were posted in the last 3 days.** They show as *New: members* below: members see the firm and apply link the day a role posts, while the first applications are still being read. [Try it free for 7 days](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=san-francisco-finance-jobs).
+**3 of these were posted in the last 3 days.** They show as *New: members* below: members see the firm and apply link the day a role posts, while the first applications are still being read. [Try it free for 7 days](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=san-francisco-finance-jobs).
 
 **Get your best matches by email, free, no card:** [pick your area and city](https://www.bellavego.com/finance/san-francisco?utm_source=github&utm_medium=list&utm_campaign=san-francisco-finance-jobs).
 
@@ -31,8 +31,8 @@ Dates are the ones employers state in their own postings; most state none. [All 
 | *Members only* | Parthenon - Strategy and Execution - Media Value Creation - Director - Multiple Locations | San Francisco | 3+ yrs | 2026-12-22 | [New: members](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=san-francisco-finance-jobs) |
 | *Members only* | Acquisitions Senior Associate / San Francisco, CA | San Francisco | 3+ yrs | 2026-12-22 | [New: members](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=san-francisco-finance-jobs) |
 | *Members only* | Acquisition Analyst - San Francisco, CA | San Francisco | 0-2 yrs | 2026-12-22 | [New: members](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=san-francisco-finance-jobs) |
-| *Members only* | Associate, Next Gen Compute Investing | San Francisco | None required | 2026-12-20 | [New: members](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=san-francisco-finance-jobs) |
-| *Members only* | Partner, AI & Growth Investments | San Francisco | 7+ yrs | 2026-12-20 | [New: members](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=san-francisco-finance-jobs) |
+| South Park Commons (via Growth Equity Interview Guide) | Associate, Next Gen Compute Investing | San Francisco | None required | 2026-12-20 | [Apply](https://www.bellavego.com/jobs/south-park-commons-via-growth-equity-int-associate-next-gen-compute-investing-2ac6766?utm_source=github&utm_medium=list&utm_campaign=san-francisco-finance-jobs) |
+| InvestX Capital (via Growth Equity Interview Guide) | Partner, AI & Growth Investments | San Francisco | 7+ yrs | 2026-12-20 | [Apply](https://www.bellavego.com/jobs/investx-capital-via-growth-equity-interv-partner-ai-growth-investments-54be8dd?utm_source=github&utm_medium=list&utm_campaign=san-francisco-finance-jobs) |
 | [PJT Partners](https://www.bellavego.com/firms/pjt-partners/2028-summer?utm_source=github&utm_medium=list&utm_campaign=san-francisco-finance-jobs) | 2028 Summer Analyst - Strategic Advisory (San Francisco) | San Francisco | 2028 Summer Intern | 2026-12-18 | [Apply](https://www.bellavego.com/jobs/pjt-partners-2028-summer-analyst-strategic-advisory-san-francisco-9ff81fa?utm_source=github&utm_medium=list&utm_campaign=san-francisco-finance-jobs) |
 | Bell Partners | Director, Asset Management | San Francisco | 5+ yrs | 2026-12-17 | [Apply](https://www.bellavego.com/jobs/bell-partners-director-asset-management-19dc9fc?utm_source=github&utm_medium=list&utm_campaign=san-francisco-finance-jobs) |
 | [Financial Technology Partners](https://www.bellavego.com/firms/financial-technology-partners?utm_source=github&utm_medium=list&utm_campaign=san-francisco-finance-jobs) | Associate, Investment Banking | San Francisco | 2+ yrs | 2026-12-17 | [Apply](https://www.bellavego.com/jobs/financial-technology-partners-associate-investment-banking-16bef99?utm_source=github&utm_medium=list&utm_campaign=san-francisco-finance-jobs) |
