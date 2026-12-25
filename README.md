@@ -2,18 +2,18 @@
 
 Finance roles in San Francisco: investment banks, asset managers, growth equity and venture-adjacent finance.
 
-**65 open postings from 40 employers on our board** · updated December 24, 2026, once a day · [search and filter them](https://www.bellavego.com/finance/san-francisco?utm_source=github&utm_medium=list&utm_campaign=san-francisco-finance-jobs)
+**65 open postings from 40 employers on our board** · updated December 25, 2026, once a day · [search and filter them](https://www.bellavego.com/finance/san-francisco?utm_source=github&utm_medium=list&utm_campaign=san-francisco-finance-jobs)
 
-**4** were posted in the last 3 days. Those rows leave out the employer until the date shown, when they open to everyone. [Members](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=san-francisco-finance-jobs) see them now.
+**1** was posted in the last 3 days. Those rows leave out the employer until the date shown, when they open to everyone. [Members](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=san-francisco-finance-jobs) see them now.
 
 Jump to: [Closing soonest](#closing-soonest)
 
 | Employer | Role | Location | Level | Pay per year | Posted | Link |
 |---|---|---|---|---|---|---|
 | *New* | International Equities Investment Analyst | San Francisco, CA | 0-2 yrs (est.) |  | 2026-12-24 | [Opens Dec 27](https://www.bellavego.com/finance/entry-level/asset-management?utm_source=github&utm_medium=list&utm_campaign=san-francisco-finance-jobs) |
-| *New* | Acquisitions Senior Associate / San Francisco, CA | San Francisco, CA | 3+ yrs (est.) |  | 2026-12-22 | [Opens Dec 25](https://www.bellavego.com/real-estate/experienced?utm_source=github&utm_medium=list&utm_campaign=san-francisco-finance-jobs) |
-| *New* | Acquisition Analyst - San Francisco, CA | San Francisco, CA | 0-2 yrs (est.) |  | 2026-12-22 | [Opens Dec 25](https://www.bellavego.com/real-estate/entry-level?utm_source=github&utm_medium=list&utm_campaign=san-francisco-finance-jobs) |
-| *New* | Strategy and Execution - Media Value Creation - Director - Multiple Locations | San Francisco, CA | 3+ yrs | $220K-$235K | 2026-12-22 | [Opens Dec 25](https://www.bellavego.com/finance/experienced/private-equity?utm_source=github&utm_medium=list&utm_campaign=san-francisco-finance-jobs) |
+| FPA Multifamily | Acquisitions Senior Associate / San Francisco, CA | San Francisco, CA | 3+ yrs (est.) |  | 2026-12-22 | [Apply](https://www.bellavego.com/jobs/fpa-multifamily-acquisitions-senior-associate-san-francisco-ca-5e6c21b?utm_source=github&utm_medium=list&utm_campaign=san-francisco-finance-jobs) |
+| FPA Multifamily | Multifamily Acquisition Analyst - San Francisco, CA | San Francisco, CA | 0-2 yrs (est.) |  | 2026-12-22 | [Apply](https://www.bellavego.com/jobs/fpa-multifamily-multifamily-acquisition-analyst-san-francisco-ca-31bf654?utm_source=github&utm_medium=list&utm_campaign=san-francisco-finance-jobs) |
+| [EY](https://www.bellavego.com/firms/ey?utm_source=github&utm_medium=list&utm_campaign=san-francisco-finance-jobs) | EY-Parthenon - Strategy and Execution - Media Value Creation - Director - Multiple Locations | San Francisco, CA | 3+ yrs | $220K-$235K | 2026-12-22 | [Apply](https://www.bellavego.com/jobs/ey-ey-parthenon-strategy-and-execution-media-value-creation-director-mult-0e2e928?utm_source=github&utm_medium=list&utm_campaign=san-francisco-finance-jobs) |
 | South Park Commons | Associate, Next Gen Compute Investing | San Francisco, CA | None required |  | 2026-12-20 | [Apply](https://www.bellavego.com/jobs/south-park-commons-via-growth-equity-int-associate-next-gen-compute-investing-2ac6766?utm_source=github&utm_medium=list&utm_campaign=san-francisco-finance-jobs) |
 | InvestX Capital | Partner, AI & Growth Investments | San Francisco, CA | 7+ yrs |  | 2026-12-20 | [Apply](https://www.bellavego.com/jobs/investx-capital-via-growth-equity-interv-partner-ai-growth-investments-54be8dd?utm_source=github&utm_medium=list&utm_campaign=san-francisco-finance-jobs) |
 | [PJT Partners](https://www.bellavego.com/firms/pjt-partners/2028-summer?utm_source=github&utm_medium=list&utm_campaign=san-francisco-finance-jobs) | 2028 Summer Analyst - Strategic Advisory (San Francisco) | San Francisco, CA | Summer 2028 | $120K | 2026-12-18 | [Apply](https://www.bellavego.com/jobs/pjt-partners-2028-summer-analyst-strategic-advisory-san-francisco-9ff81fa?utm_source=github&utm_medium=list&utm_campaign=san-francisco-finance-jobs) |
