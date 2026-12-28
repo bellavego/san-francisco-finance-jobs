@@ -2,14 +2,14 @@
 
 Finance roles in San Francisco: investment banks, asset managers, growth equity and venture-adjacent finance.
 
-**68 jobs free to open, no account needed.** Click a title, then Apply on its page opens the original posting. Updated December 27, 2026, once a day. [Search and filter](https://www.bellavego.com/finance/san-francisco?utm_source=github&utm_medium=list&utm_campaign=san-francisco-finance-jobs&utm_content=san-francisco-finance-jobs.top-search).
+**67 jobs free to open, no account needed.** Click a title, then Apply on its page opens the original posting. Updated December 28, 2026, once a day. [Search and filter](https://www.bellavego.com/finance/san-francisco?utm_source=github&utm_medium=list&utm_campaign=san-francisco-finance-jobs&utm_content=san-francisco-finance-jobs.top-search).
 
-Jump to: [More closing dates](#more-closing-dates) · [First jobs, 0-2 years (9)](#first-jobs-0-2-years-9) · [Internships and summer programs (34)](#internships-and-summer-programs-34) · [2-5 years (22)](#2-5-years-22) · [6+ years and senior titles (3)](#6-years-and-senior-titles-3)
+Jump to: [More closing dates](#more-closing-dates) · [First jobs, 0-2 years (9)](#first-jobs-0-2-years-9) · [Internships and summer programs (34)](#internships-and-summer-programs-34) · [2-5 years (22)](#2-5-years-22) · [6+ years and senior titles (2)](#6-years-and-senior-titles-2) · [New in the last 3 days (1)](#new-in-the-last-3-days-1)
 
 **Closing in the next 14 days (3 jobs)**
 
 - **Dec 31** · [Campus Recruiting - 2028 Investment Banking Summer Analyst - San Francisco, CA](https://www.bellavego.com/jobs/piper-sandler-campus-recruiting-2028-investment-banking-summer-analyst-san-francisco-6637928?utm_source=github&utm_medium=list&utm_campaign=san-francisco-finance-jobs&utm_content=san-francisco-finance-jobs.top-closing) · Piper Sandler · San Francisco, CA
-- **Jan 3** · [San Francisco - Technology Summer 2028 Internship - Investment Banking](https://www.bellavego.com/jobs/bmo-capital-markets-san-francisco-technology-summer-2028-internship-investment-banking-20642b7?utm_source=github&utm_medium=list&utm_campaign=san-francisco-finance-jobs&utm_content=san-francisco-finance-jobs.top-closing) · BMO Capital Markets · San Francisco, CA · 1 more in the tables below
+- **Jan 3** · [San Francisco - Technology Summer 2028 Internship - Investment Banking](https://www.bellavego.com/jobs/bmo-capital-markets-san-francisco-technology-summer-2028-internship-investment-banking-20642b7?utm_source=github&utm_medium=list&utm_campaign=san-francisco-finance-jobs&utm_content=san-francisco-finance-jobs.top-closing) · BMO Capital Markets · San Francisco, CA · [1 more at BMO Capital Markets](https://www.bellavego.com/firms/bmo-capital-markets/2028-summer?utm_source=github&utm_medium=list&utm_campaign=san-francisco-finance-jobs&utm_content=san-francisco-finance-jobs.closing-more)
 - [More closing dates](#more-closing-dates)
 
 **Newest free jobs**
@@ -20,13 +20,13 @@ Jump to: [More closing dates](#more-closing-dates) · [First jobs, 0-2 years (9)
 - [2027 NextGen Summer Internship - Leasing](https://www.bellavego.com/jobs/hudson-pacific-properties-2027-nextgen-summer-internship-leasing-8e528bb?utm_source=github&utm_medium=list&utm_campaign=san-francisco-finance-jobs&utm_content=san-francisco-finance-jobs.top-free) · Hudson Pacific Properties · San Francisco, CA · posted Dec 18
 - [2028 Summer Analyst Program - Investment Banking, Technology (San Francisco)](https://www.bellavego.com/jobs/td-securities-2028-summer-analyst-program-investment-banking-technology-san-francisc-065bc97?utm_source=github&utm_medium=list&utm_campaign=san-francisco-finance-jobs&utm_content=san-francisco-finance-jobs.top-free) · TD Securities · San Francisco, CA · posted Dec 14
 
-**Every job on this list is free today.** Members see the next ones 3 days before they are free here: [see today's roles](https://www.bellavego.com/finance/san-francisco?utm_source=github&utm_medium=list&utm_campaign=san-francisco-finance-jobs&utm_content=san-francisco-finance-jobs.top-new). 7-day trial, card needed, then $17 a month.
+**Members can open 1 newer job now**, up to 3 days before it is free here: [see today's roles](https://www.bellavego.com/finance/san-francisco?utm_source=github&utm_medium=list&utm_campaign=san-francisco-finance-jobs&utm_content=san-francisco-finance-jobs.top-new) or [the titles below](#new-in-the-last-3-days-1). 7-day trial, card needed, then $17 a month.
 
 **Closest lists:** [Summer 2028 Finance Internships in California](https://github.com/bellavego/summer-2028-finance-internships-california) · [California Finance Jobs](https://github.com/bellavego/california-finance-jobs) · [2027 Finance New Grad and Entry-Level Jobs](https://github.com/bellavego/finance-new-grad-2027)
 
-**68 open postings from 42 employers on our board**.
+**68 open postings from 43 employers on our board**.
 
-**Employers with the most open roles:** Financial Technology Partners (7), BlackRock (4), TD Securities (3), Ardian (2), BMO Capital Markets (2), Barclays (2). 32 postings state pay and 4 state a closing date.
+**Employers with the most open roles:** Financial Technology Partners (7), BlackRock (3), TD Securities (3), Ardian (2), BMO Capital Markets (2), Barclays (2). 31 postings state pay and 4 state a closing date.
 
 ## More closing dates
 
@@ -116,13 +116,20 @@ Dates are the ones employers state in their own postings; most state none. [All 
 | [Financial Technology Partners](https://www.bellavego.com/firms/financial-technology-partners?utm_source=github&utm_medium=list&utm_campaign=san-francisco-finance-jobs&utm_content=san-francisco-finance-jobs.firm) | [Equity Research Associate - FinTech](https://www.bellavego.com/jobs/financial-technology-partners-equity-research-associate-fintech-46e2a58?utm_source=github&utm_medium=list&utm_campaign=san-francisco-finance-jobs&utm_content=san-francisco-finance-jobs.role) | San Francisco, CA | 2+ yrs |  | Oct 29 | [Apply](https://www.bellavego.com/jobs/financial-technology-partners-equity-research-associate-fintech-46e2a58?utm_source=github&utm_medium=list&utm_campaign=san-francisco-finance-jobs&utm_content=san-francisco-finance-jobs.apply) |
 | [Financial Technology Partners](https://www.bellavego.com/firms/financial-technology-partners?utm_source=github&utm_medium=list&utm_campaign=san-francisco-finance-jobs&utm_content=san-francisco-finance-jobs.firm) | [Equity Research Vice President - FinTech](https://www.bellavego.com/jobs/financial-technology-partners-equity-research-vice-president-fintech-07f3665?utm_source=github&utm_medium=list&utm_campaign=san-francisco-finance-jobs&utm_content=san-francisco-finance-jobs.role) | San Francisco, CA | 5+ yrs |  | Oct 29 | [Apply](https://www.bellavego.com/jobs/financial-technology-partners-equity-research-vice-president-fintech-07f3665?utm_source=github&utm_medium=list&utm_campaign=san-francisco-finance-jobs&utm_content=san-francisco-finance-jobs.apply) |
 
-## 6+ years and senior titles (3)
+## 6+ years and senior titles (2)
 
-| Employer | Role | Location | Level | Pay per year | Posted | Link |
-|---|---|---|---|---|---|---|
-| InvestX Capital | [Partner, AI & Growth Investments](https://www.bellavego.com/jobs/investx-capital-via-growth-equity-interv-partner-ai-growth-investments-54be8dd?utm_source=github&utm_medium=list&utm_campaign=san-francisco-finance-jobs&utm_content=san-francisco-finance-jobs.role) | San Francisco, CA | 7+ yrs |  | Dec 20 | [Apply](https://www.bellavego.com/jobs/investx-capital-via-growth-equity-interv-partner-ai-growth-investments-54be8dd?utm_source=github&utm_medium=list&utm_campaign=san-francisco-finance-jobs&utm_content=san-francisco-finance-jobs.apply) |
-| KPMG | [Director, Venture Strategy & Investments](https://www.bellavego.com/jobs/kpmg-via-growth-equity-interview-guide-director-venture-strategy-investments-45593c0?utm_source=github&utm_medium=list&utm_campaign=san-francisco-finance-jobs&utm_content=san-francisco-finance-jobs.role) | San Francisco, CA | 8+ yrs |  | Dec 13 | [Apply](https://www.bellavego.com/jobs/kpmg-via-growth-equity-interview-guide-director-venture-strategy-investments-45593c0?utm_source=github&utm_medium=list&utm_campaign=san-francisco-finance-jobs&utm_content=san-francisco-finance-jobs.apply) |
-| [BlackRock](https://www.bellavego.com/firms/blackrock?utm_source=github&utm_medium=list&utm_campaign=san-francisco-finance-jobs&utm_content=san-francisco-finance-jobs.firm) | [Director, Institutional Sales - Defined Benefit / Defined Contribution Plans -](https://www.bellavego.com/jobs/blackrock-director-institutional-sales-defined-benefit-defined-contribution-plan-de651a0?utm_source=github&utm_medium=list&utm_campaign=san-francisco-finance-jobs&utm_content=san-francisco-finance-jobs.role) | San Francisco, CA | 10+ yrs | $270K | Dec 7 | [Apply](https://www.bellavego.com/jobs/blackrock-director-institutional-sales-defined-benefit-defined-contribution-plan-de651a0?utm_source=github&utm_medium=list&utm_campaign=san-francisco-finance-jobs&utm_content=san-francisco-finance-jobs.apply) |
+| Employer | Role | Location | Level | Posted | Link |
+|---|---|---|---|---|---|
+| InvestX Capital | [Partner, AI & Growth Investments](https://www.bellavego.com/jobs/investx-capital-via-growth-equity-interv-partner-ai-growth-investments-54be8dd?utm_source=github&utm_medium=list&utm_campaign=san-francisco-finance-jobs&utm_content=san-francisco-finance-jobs.role) | San Francisco, CA | 7+ yrs | Dec 20 | [Apply](https://www.bellavego.com/jobs/investx-capital-via-growth-equity-interv-partner-ai-growth-investments-54be8dd?utm_source=github&utm_medium=list&utm_campaign=san-francisco-finance-jobs&utm_content=san-francisco-finance-jobs.apply) |
+| KPMG | [Director, Venture Strategy & Investments](https://www.bellavego.com/jobs/kpmg-via-growth-equity-interview-guide-director-venture-strategy-investments-45593c0?utm_source=github&utm_medium=list&utm_campaign=san-francisco-finance-jobs&utm_content=san-francisco-finance-jobs.role) | San Francisco, CA | 8+ yrs | Dec 13 | [Apply](https://www.bellavego.com/jobs/kpmg-via-growth-equity-interview-guide-director-venture-strategy-investments-45593c0?utm_source=github&utm_medium=list&utm_campaign=san-francisco-finance-jobs&utm_content=san-francisco-finance-jobs.apply) |
+
+## New in the last 3 days (1)
+
+These are the newest roles on our board. The employer shows here on the date given. Members see it now, with the link to apply: [7-day trial](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=san-francisco-finance-jobs&utm_content=san-francisco-finance-jobs.new-trial), then $17 a month. Card needed; cancel before day 7 and you pay nothing.
+
+| Role | Location | Link |
+|---|---|---|
+| Associate, Technical Founders | San Francisco, CA | [Opens Dec 30](https://www.bellavego.com/finance/entry-level/venture-capital?utm_source=github&utm_medium=list&utm_campaign=san-francisco-finance-jobs&utm_content=san-francisco-finance-jobs.locked) · [Free trial](https://www.bellavego.com/sign-up?role=37df5d1&utm_source=github&utm_medium=list&utm_campaign=san-francisco-finance-jobs&utm_content=san-francisco-finance-jobs.locked-trial) |
 
 ## How to read this list
 
