@@ -2,7 +2,7 @@
 
 Finance roles in San Francisco: investment banks, asset managers, growth equity and venture-adjacent finance.
 
-**69 jobs free to open, no account needed.** Click a title, then Apply on its page opens the original posting. Updated December 28, 2026, once a day. [Search and filter](https://www.bellavego.com/finance/san-francisco?utm_source=github&utm_medium=list&utm_campaign=san-francisco-finance-jobs&utm_content=san-francisco-finance-jobs.top-search).
+**69 jobs free to open, no account needed.** Click a title, then Apply on its page opens the original posting. Updated December 29, 2026, once a day. [Search and filter](https://www.bellavego.com/finance/san-francisco?utm_source=github&utm_medium=list&utm_campaign=san-francisco-finance-jobs&utm_content=san-francisco-finance-jobs.top-search).
 
 Jump to: [More closing dates](#more-closing-dates) · [First jobs, 0-2 years (9)](#first-jobs-0-2-years-9) · [Internships and summer programs (35)](#internships-and-summer-programs-35) · [2-5 years (22)](#2-5-years-22) · [6+ years and senior titles (3)](#6-years-and-senior-titles-3) · [New in the last 3 days (1)](#new-in-the-last-3-days-1)
 
