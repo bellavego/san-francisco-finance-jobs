@@ -2,27 +2,25 @@
 
 Finance roles in San Francisco: investment banks, asset managers, growth equity and venture-adjacent finance.
 
-**70 jobs free to read in full.** Click a title, then Apply on its page opens the original posting (with a free account: one click with Google, no card). Updated December 31, 2026, once a day. [Search and filter](https://www.bellavego.com/finance/san-francisco?utm_source=github&utm_medium=list&utm_campaign=san-francisco-finance-jobs&utm_content=san-francisco-finance-jobs.top-search).
+**70 jobs free to read.** Updated December 31, 2026, once a day. [Search and filter](https://www.bellavego.com/finance/san-francisco?utm_source=github&utm_medium=list&utm_campaign=san-francisco-finance-jobs&utm_content=san-francisco-finance-jobs.top-search).
 
-**Get the ones that fit you by email, free.** [Make a free account](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=san-francisco-finance-jobs&utm_content=san-francisco-finance-jobs.top-account) with Google and say what you want: the work, the city, your class year. We email you new jobs that fit, and you can open every job here up to 3 days early. No card.
+**[Get new roles that fit you by email](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=san-francisco-finance-jobs&utm_content=san-francisco-finance-jobs.top-account).** Free account with Google, no card. You need it to apply, and it shows the 2 newest roles here now ([titles](#new-in-the-last-3-days-2)).
 
-Jump to: [More closing dates](#more-closing-dates) · [First jobs, 0-2 years (10)](#first-jobs-0-2-years-10) · [Internships and summer programs (36)](#internships-and-summer-programs-36) · [2-5 years (20)](#2-5-years-20) · [6+ years and senior titles (4)](#6-years-and-senior-titles-4) · [New in the last 3 days (2)](#new-in-the-last-3-days-2)
+**Closing in the next 31 days (4 jobs)**
 
-**Closing in the next 14 days (3 jobs)**
+- **Dec 31** · [Campus Recruiting - 2028 Investment Banking Summer Analyst - San Francisco, CA](https://www.bellavego.com/jobs/piper-sandler-campus-recruiting-2028-investment-banking-summer-analyst-san-francisco-6637928?utm_source=github&utm_medium=list&utm_campaign=san-francisco-finance-jobs&utm_content=san-francisco-finance-jobs.top-closing) · Piper Sandler · San Francisco, CA · Summer 2028 · $110K yearly rate
+- **Jan 3** · [San Francisco - Technology Summer 2028 Internship - Investment Banking](https://www.bellavego.com/jobs/bmo-capital-markets-san-francisco-technology-summer-2028-internship-investment-banking-20642b7?utm_source=github&utm_medium=list&utm_campaign=san-francisco-finance-jobs&utm_content=san-francisco-finance-jobs.top-closing) · BMO Capital Markets · San Francisco, CA · Summer 2028 · $110K yearly rate · [1 more at BMO Capital Markets](https://www.bellavego.com/firms/bmo-capital-markets/2028-summer?utm_source=github&utm_medium=list&utm_campaign=san-francisco-finance-jobs&utm_content=san-francisco-finance-jobs.closing-more)
+- **Jan 31** · [2027 NextGen Summer Internship - Leasing](https://www.bellavego.com/jobs/hudson-pacific-properties-2027-nextgen-summer-internship-leasing-8e528bb?utm_source=github&utm_medium=list&utm_campaign=san-francisco-finance-jobs&utm_content=san-francisco-finance-jobs.top-closing) · Hudson Pacific Properties · San Francisco, CA · Summer 2027 · $52K yearly rate
 
-- **Dec 31** · [Campus Recruiting - 2028 Investment Banking Summer Analyst - San Francisco, CA](https://www.bellavego.com/jobs/piper-sandler-campus-recruiting-2028-investment-banking-summer-analyst-san-francisco-6637928?utm_source=github&utm_medium=list&utm_campaign=san-francisco-finance-jobs&utm_content=san-francisco-finance-jobs.top-closing) · Piper Sandler · San Francisco, CA
-- **Jan 3** · [San Francisco - Technology Summer 2028 Internship - Investment Banking](https://www.bellavego.com/jobs/bmo-capital-markets-san-francisco-technology-summer-2028-internship-investment-banking-20642b7?utm_source=github&utm_medium=list&utm_campaign=san-francisco-finance-jobs&utm_content=san-francisco-finance-jobs.top-closing) · BMO Capital Markets · San Francisco, CA · [1 more at BMO Capital Markets](https://www.bellavego.com/firms/bmo-capital-markets/2028-summer?utm_source=github&utm_medium=list&utm_campaign=san-francisco-finance-jobs&utm_content=san-francisco-finance-jobs.closing-more)
-- [More closing dates](#more-closing-dates)
+Jump to: [First jobs, 0-2 years (10)](#first-jobs-0-2-years-10) · [Internships and summer programs (36)](#internships-and-summer-programs-36) · [2-5 years (20)](#2-5-years-20) · [6+ years and senior titles (4)](#6-years-and-senior-titles-4) · [New in the last 3 days (2)](#new-in-the-last-3-days-2)
 
-**Newest free jobs**
+**Recent free jobs**
 
-- [International Equities Investment Analyst](https://www.bellavego.com/jobs/bailard-international-equities-investment-analyst-b2f30e8?utm_source=github&utm_medium=list&utm_campaign=san-francisco-finance-jobs&utm_content=san-francisco-finance-jobs.top-free) · Bailard · San Francisco, CA · posted Dec 24
-- [Multifamily Acquisition Analyst - San Francisco, CA](https://www.bellavego.com/jobs/fpa-multifamily-multifamily-acquisition-analyst-san-francisco-ca-31bf654?utm_source=github&utm_medium=list&utm_campaign=san-francisco-finance-jobs&utm_content=san-francisco-finance-jobs.top-free) · FPA Multifamily · San Francisco, CA · posted Dec 22
-- [2028 Summer Analyst - Strategic Advisory (San Francisco)](https://www.bellavego.com/jobs/pjt-partners-2028-summer-analyst-strategic-advisory-san-francisco-9ff81fa?utm_source=github&utm_medium=list&utm_campaign=san-francisco-finance-jobs&utm_content=san-francisco-finance-jobs.top-free) · PJT Partners · San Francisco, CA · posted Dec 18
-- [2027 NextGen Summer Internship - Leasing](https://www.bellavego.com/jobs/hudson-pacific-properties-2027-nextgen-summer-internship-leasing-8e528bb?utm_source=github&utm_medium=list&utm_campaign=san-francisco-finance-jobs&utm_content=san-francisco-finance-jobs.top-free) · Hudson Pacific Properties · San Francisco, CA · posted Dec 18
-- [2028 Summer Analyst Program - Investment Banking, Technology (San Francisco)](https://www.bellavego.com/jobs/td-securities-2028-summer-analyst-program-investment-banking-technology-san-francisc-065bc97?utm_source=github&utm_medium=list&utm_campaign=san-francisco-finance-jobs&utm_content=san-francisco-finance-jobs.top-free) · TD Securities · San Francisco, CA · posted Dec 14
-
-**A free account opens 2 newer jobs now**, up to 3 days before they are free here: [see today's roles](https://www.bellavego.com/finance/san-francisco?utm_source=github&utm_medium=list&utm_campaign=san-francisco-finance-jobs&utm_content=san-francisco-finance-jobs.top-new) or [the titles below](#new-in-the-last-3-days-2). Sign in with Google, no card.
+- [International Equities Investment Analyst](https://www.bellavego.com/jobs/bailard-international-equities-investment-analyst-b2f30e8?utm_source=github&utm_medium=list&utm_campaign=san-francisco-finance-jobs&utm_content=san-francisco-finance-jobs.top-free) · Bailard · San Francisco, CA · 0-2 yrs (est.) · posted Dec 24
+- [Acquisitions Senior Associate / San Francisco, CA](https://www.bellavego.com/jobs/fpa-multifamily-acquisitions-senior-associate-san-francisco-ca-5e6c21b?utm_source=github&utm_medium=list&utm_campaign=san-francisco-finance-jobs&utm_content=san-francisco-finance-jobs.top-free) · FPA Multifamily · San Francisco, CA · 4+ yrs · $135K-$170K a year · posted Dec 22
+- [EY-Parthenon - Strategy and Execution - Media Value Creation - Director…](https://www.bellavego.com/jobs/ey-ey-parthenon-strategy-and-execution-media-value-creation-director-mult-0e2e928?utm_source=github&utm_medium=list&utm_campaign=san-francisco-finance-jobs&utm_content=san-francisco-finance-jobs.top-free) · EY · San Francisco, CA · 3+ yrs · $220K-$235K a year · posted Dec 22
+- [2028 Summer Analyst Program - Investment Banking, Technology (San Francisco)](https://www.bellavego.com/jobs/td-securities-2028-summer-analyst-program-investment-banking-technology-san-francisc-065bc97?utm_source=github&utm_medium=list&utm_campaign=san-francisco-finance-jobs&utm_content=san-francisco-finance-jobs.top-free) · TD Securities · San Francisco, CA · Summer 2028 · $62K-$94K yearly rate · posted Dec 14
+- [Analyst - Strategic Advisory (Technology M&A)](https://www.bellavego.com/jobs/pjt-partners-analyst-strategic-advisory-technology-m-a-eb919bb?utm_source=github&utm_medium=list&utm_campaign=san-francisco-finance-jobs&utm_content=san-francisco-finance-jobs.top-free) · PJT Partners · San Francisco, CA · 0-2 yrs (est.) · $120K-$150K a year · posted Dec 10
 
 **Closest lists:** [Summer 2028 Finance Internships in California](https://github.com/bellavego/summer-2028-finance-internships-california) · [California Finance Jobs](https://github.com/bellavego/california-finance-jobs) · [New Grad Finance Jobs 2027 and Entry-Level Finance Jobs](https://github.com/bellavego/finance-new-grad-2027)
 
@@ -30,15 +28,7 @@ Jump to: [More closing dates](#more-closing-dates) · [First jobs, 0-2 years (10
 
 **Employers with the most open roles:** BlackRock (3), Financial Technology Partners (3), TD Securities (3), Ardian (2), BMO Capital Markets (2), Barclays (2). 37 postings state pay and 4 state a closing date.
 
-**Know a role that is missing, or one that has closed?** [Tell us here](https://github.com/bellavego/san-francisco-finance-jobs/issues/new?title=Missing%20or%20closed%20role&body=Link%20to%20the%20posting%3A%20). If this list helps, star it so you can find it again.
-
-## More closing dates
-
-| Closes | Employer | Roles |
-|---|---|---|
-| Jan 31 | Hudson Pacific Properties | [2027 NextGen Summer Internship - Leasing](https://www.bellavego.com/jobs/hudson-pacific-properties-2027-nextgen-summer-internship-leasing-8e528bb?utm_source=github&utm_medium=list&utm_campaign=san-francisco-finance-jobs&utm_content=san-francisco-finance-jobs.closing) |
-
-Dates are the ones employers state in their own postings; most state none. [All deadlines](https://www.bellavego.com/deadlines?utm_source=github&utm_medium=list&utm_campaign=san-francisco-finance-jobs&utm_content=san-francisco-finance-jobs.deadlines).
+**Know a role that is missing, or one that has closed?** [Tell us here](https://github.com/bellavego/san-francisco-finance-jobs/issues/new?title=Missing%20or%20closed%20role&body=Link%20to%20the%20posting%3A%20).
 
 ## First jobs, 0-2 years (10)
 
@@ -170,4 +160,4 @@ Membership adds the newest roles and up to two emails a day with roles that fit 
 - [All lists](https://github.com/bellavego?tab=repositories)
 
 ---
-Maintained by [BellAveGo](https://www.bellavego.com?utm_source=github&utm_medium=list&utm_campaign=san-francisco-finance-jobs&utm_content=san-francisco-finance-jobs.footer), a job board for finance, law and real estate. Star this list to find it again. Wrong tag or a closed role? [Tell us in an issue](https://github.com/bellavego/san-francisco-finance-jobs/issues/new).
+Maintained by [BellAveGo](https://www.bellavego.com?utm_source=github&utm_medium=list&utm_campaign=san-francisco-finance-jobs&utm_content=san-francisco-finance-jobs.footer), a job board for finance, law and real estate. Wrong tag or a closed role? [Tell us in an issue](https://github.com/bellavego/san-francisco-finance-jobs/issues/new).
