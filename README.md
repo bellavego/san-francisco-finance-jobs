@@ -4,6 +4,8 @@ Finance roles in San Francisco: investment banks, asset managers, growth equity 
 
 **69 jobs free to open, no account needed.** Click a title, then Apply on its page opens the original posting (it asks for your email the first time). Updated December 30, 2026, once a day. [Search and filter](https://www.bellavego.com/finance/san-francisco?utm_source=github&utm_medium=list&utm_campaign=san-francisco-finance-jobs&utm_content=san-francisco-finance-jobs.top-search).
 
+**Get the ones that fit you by email, free.** [Make a free account](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=san-francisco-finance-jobs&utm_content=san-francisco-finance-jobs.top-account) with Google and say what you want: the work, the city, your class year. We email you new jobs that fit, and you can open every job here up to 3 days early. No card.
+
 Jump to: [More closing dates](#more-closing-dates) · [First jobs, 0-2 years (10)](#first-jobs-0-2-years-10) · [Internships and summer programs (36)](#internships-and-summer-programs-36) · [2-5 years (20)](#2-5-years-20) · [6+ years and senior titles (3)](#6-years-and-senior-titles-3) · [New in the last 3 days (3)](#new-in-the-last-3-days-3)
 
 **Closing in the next 14 days (3 jobs)**
@@ -20,7 +22,7 @@ Jump to: [More closing dates](#more-closing-dates) · [First jobs, 0-2 years (10
 - [2027 NextGen Summer Internship - Leasing](https://www.bellavego.com/jobs/hudson-pacific-properties-2027-nextgen-summer-internship-leasing-8e528bb?utm_source=github&utm_medium=list&utm_campaign=san-francisco-finance-jobs&utm_content=san-francisco-finance-jobs.top-free) · Hudson Pacific Properties · San Francisco, CA · posted Dec 18
 - [2028 Summer Analyst Program - Investment Banking, Technology (San Francisco)](https://www.bellavego.com/jobs/td-securities-2028-summer-analyst-program-investment-banking-technology-san-francisc-065bc97?utm_source=github&utm_medium=list&utm_campaign=san-francisco-finance-jobs&utm_content=san-francisco-finance-jobs.top-free) · TD Securities · San Francisco, CA · posted Dec 14
 
-**Members can open 3 newer jobs now** (2-5 years: 2; 6+ years and senior titles: 1), up to 3 days before they are free here: [see today's roles](https://www.bellavego.com/finance/san-francisco?utm_source=github&utm_medium=list&utm_campaign=san-francisco-finance-jobs&utm_content=san-francisco-finance-jobs.top-new) or [the titles below](#new-in-the-last-3-days-3). 7-day trial, card needed, then $17 a month.
+**A free account opens 3 newer jobs now** (2-5 years: 2; 6+ years and senior titles: 1), up to 3 days before they are free here: [see today's roles](https://www.bellavego.com/finance/san-francisco?utm_source=github&utm_medium=list&utm_campaign=san-francisco-finance-jobs&utm_content=san-francisco-finance-jobs.top-new) or [the titles below](#new-in-the-last-3-days-3). Sign in with Google, no card.
 
 **Closest lists:** [Summer 2028 Finance Internships in California](https://github.com/bellavego/summer-2028-finance-internships-california) · [California Finance Jobs](https://github.com/bellavego/california-finance-jobs) · [New Grad Finance Jobs 2027 and Entry-Level Finance Jobs](https://github.com/bellavego/finance-new-grad-2027)
 
@@ -129,13 +131,13 @@ Dates are the ones employers state in their own postings; most state none. [All 
 
 ## New in the last 3 days (3)
 
-These are the newest roles on our board. The employer shows here on the date given. Members see it now, with the link to apply: [7-day trial](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=san-francisco-finance-jobs&utm_content=san-francisco-finance-jobs.new-trial), then $17 a month. Card needed; cancel before day 7 and you pay nothing.
+These are the newest roles on our board. The employer shows here on the date given. Members see it now, with the link to apply: [join free](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=san-francisco-finance-jobs&utm_content=san-francisco-finance-jobs.new-trial) with a Google account, no card.
 
 | Role | Location | Level | Link |
 |---|---|---|---|
-| Associate, Multi-Asset Portfolio Manager | San Francisco, CA | 5+ yrs (est.) | [Opens Jan 1](https://www.bellavego.com/finance/experienced/asset-management?utm_source=github&utm_medium=list&utm_campaign=san-francisco-finance-jobs&utm_content=san-francisco-finance-jobs.locked) · [Free trial](https://www.bellavego.com/sign-up?role=3de2c1d&utm_source=github&utm_medium=list&utm_campaign=san-francisco-finance-jobs&utm_content=san-francisco-finance-jobs.locked-trial) |
-| Analyst, Multifamily Asset Management | San Francisco, CA | 2+ yrs | [Opens Jan 1](https://www.bellavego.com/real-estate/experienced?utm_source=github&utm_medium=list&utm_campaign=san-francisco-finance-jobs&utm_content=san-francisco-finance-jobs.locked) · [Free trial](https://www.bellavego.com/sign-up?role=1666b6f&utm_source=github&utm_medium=list&utm_campaign=san-francisco-finance-jobs&utm_content=san-francisco-finance-jobs.locked-trial) |
-| Director, Institutional Sales - Defined Benefit / Defined Contribution Plans | San Francisco, CA | 10+ yrs | [Opens Dec 31](https://www.bellavego.com/finance/experienced/asset-management?utm_source=github&utm_medium=list&utm_campaign=san-francisco-finance-jobs&utm_content=san-francisco-finance-jobs.locked) · [Free trial](https://www.bellavego.com/sign-up?role=de651a0&utm_source=github&utm_medium=list&utm_campaign=san-francisco-finance-jobs&utm_content=san-francisco-finance-jobs.locked-trial) |
+| Associate, Multi-Asset Portfolio Manager | San Francisco, CA | 5+ yrs (est.) | [Opens Jan 1](https://www.bellavego.com/finance/experienced/asset-management?utm_source=github&utm_medium=list&utm_campaign=san-francisco-finance-jobs&utm_content=san-francisco-finance-jobs.locked) · [See it free](https://www.bellavego.com/sign-up?role=3de2c1d&utm_source=github&utm_medium=list&utm_campaign=san-francisco-finance-jobs&utm_content=san-francisco-finance-jobs.locked-trial) |
+| Analyst, Multifamily Asset Management | San Francisco, CA | 2+ yrs | [Opens Jan 1](https://www.bellavego.com/real-estate/experienced?utm_source=github&utm_medium=list&utm_campaign=san-francisco-finance-jobs&utm_content=san-francisco-finance-jobs.locked) · [See it free](https://www.bellavego.com/sign-up?role=1666b6f&utm_source=github&utm_medium=list&utm_campaign=san-francisco-finance-jobs&utm_content=san-francisco-finance-jobs.locked-trial) |
+| Director, Institutional Sales - Defined Benefit / Defined Contribution Plans | San Francisco, CA | 10+ yrs | [Opens Dec 31](https://www.bellavego.com/finance/experienced/asset-management?utm_source=github&utm_medium=list&utm_campaign=san-francisco-finance-jobs&utm_content=san-francisco-finance-jobs.locked) · [See it free](https://www.bellavego.com/sign-up?role=de651a0&utm_source=github&utm_medium=list&utm_campaign=san-francisco-finance-jobs&utm_content=san-francisco-finance-jobs.locked-trial) |
 
 ## How to read this list
 
@@ -149,7 +151,7 @@ These are the newest roles on our board. The employer shows here on the date giv
 - [Recruiting calendar](https://www.bellavego.com/recruiting-calendar?utm_source=github&utm_medium=list&utm_campaign=san-francisco-finance-jobs&utm_content=san-francisco-finance-jobs.calendar) for Google, Apple or Outlook.
 - [Who is hiring in finance and law right now](https://www.bellavego.com/answers?utm_source=github&utm_medium=list&utm_campaign=san-francisco-finance-jobs&utm_content=san-francisco-finance-jobs.answers).
 
-Membership adds the newest roles and up to two emails a day with roles that fit you: [7-day trial](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=san-francisco-finance-jobs&utm_content=san-francisco-finance-jobs.trial), then $17 a month. Card needed; cancel before day 7 and you pay nothing.
+Membership adds the newest roles and up to two emails a day with roles that fit you: [join free](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=san-francisco-finance-jobs&utm_content=san-francisco-finance-jobs.trial) with a Google account, no card.
 
 ## Related lists
 
