@@ -23,12 +23,6 @@ Jump to: [First jobs, 0-2 years (13)](#first-jobs-0-2-years-13) · [Internships 
 
 **Closest lists:** [Summer 2028 Finance Internships in California](https://github.com/bellavego/summer-2028-finance-internships-california) · [California Finance Jobs](https://github.com/bellavego/california-finance-jobs) · [New Grad Finance Jobs 2027 and Entry-Level Finance Jobs](https://github.com/bellavego/finance-new-grad-2027)
 
-**89 open postings from 55 employers on our board**.
-
-**Employers with the most open roles:** JPMorgan Chase (4), BlackRock (3), Financial Technology Partners (3), Goldman Sachs (3), TD Securities (3), Ardian (2). 44 postings state pay and 3 state a closing date.
-
-**Know a role that is missing, or one that has closed?** [Tell us here](https://github.com/bellavego/san-francisco-finance-jobs/issues/new?title=Missing%20or%20closed%20role&body=Link%20to%20the%20posting%3A%20).
-
 ## First jobs, 0-2 years (13)
 
 | Employer | Role | Location | Level | Pay per year | Posted | Link |
@@ -144,6 +138,14 @@ These are the newest roles on our board. The employer shows here on the date giv
 | Associate, Multi-Asset Portfolio Manager | San Francisco, CA | 5+ yrs (est.) | [Opens Jan 1](https://www.bellavego.com/finance/experienced/asset-management?utm_source=github&utm_medium=list&utm_campaign=san-francisco-finance-jobs&utm_content=san-francisco-finance-jobs.locked) · [See it free](https://www.bellavego.com/sign-up?role=3de2c1d&utm_source=github&utm_medium=list&utm_campaign=san-francisco-finance-jobs&utm_content=san-francisco-finance-jobs.locked-trial) |
 | Analyst, Multifamily Asset Management | San Francisco, CA | 2+ yrs | [Opens Jan 1](https://www.bellavego.com/real-estate/experienced?utm_source=github&utm_medium=list&utm_campaign=san-francisco-finance-jobs&utm_content=san-francisco-finance-jobs.locked) · [See it free](https://www.bellavego.com/sign-up?role=1666b6f&utm_source=github&utm_medium=list&utm_campaign=san-francisco-finance-jobs&utm_content=san-francisco-finance-jobs.locked-trial) |
 | Wealth Management - Vice President, Liquidity & Banking Specialist | San Francisco, CA | 5+ yrs (est.) | [Opens Jan 1](https://www.bellavego.com/finance/experienced/wealth-management?utm_source=github&utm_medium=list&utm_campaign=san-francisco-finance-jobs&utm_content=san-francisco-finance-jobs.locked) · [See it free](https://www.bellavego.com/sign-up?role=5f70151&utm_source=github&utm_medium=list&utm_campaign=san-francisco-finance-jobs&utm_content=san-francisco-finance-jobs.locked-trial) |
+
+## This list in numbers
+
+**89 open postings from 55 employers on our board**.
+
+**Employers with the most open roles:** JPMorgan Chase (4), BlackRock (3), Financial Technology Partners (3), Goldman Sachs (3), TD Securities (3), Ardian (2). 44 postings state pay and 3 state a closing date.
+
+**Know a role that is missing, or one that has closed?** [Tell us here](https://github.com/bellavego/san-francisco-finance-jobs/issues/new?title=Missing%20or%20closed%20role&body=Link%20to%20the%20posting%3A%20).
 
 ## How to read this list
 
