@@ -10,9 +10,11 @@ Finance roles in San Francisco: investment banks, asset managers, growth equity 
 
 - [International Equities Investment Analyst](https://www.bellavego.com/jobs/bailard-international-equities-investment-analyst-b2f30e8?utm_source=github&utm_medium=list&utm_campaign=san-francisco-finance-jobs&utm_content=san-francisco-finance-jobs.top-free) · Bailard · San Francisco, CA · 0-2 yrs (est.) · $90K-$105K a year · posted Dec 24
 - [Private Equity Analyst](https://www.bellavego.com/jobs/tobin-capital-group-private-equity-analyst-e587726?utm_source=github&utm_medium=list&utm_campaign=san-francisco-finance-jobs&utm_content=san-francisco-finance-jobs.top-free) · Tobin Capital Group · San Francisco, CA · None required · $110K-$120K a year · posted Dec 23
-- [Associate, Multi-Asset Portfolio Manager -](https://www.bellavego.com/jobs/blackrock-associate-multi-asset-portfolio-manager-3de2c1d?utm_source=github&utm_medium=list&utm_campaign=san-francisco-finance-jobs&utm_content=san-francisco-finance-jobs.top-free) · BlackRock · San Francisco, CA · 5+ yrs (est.) · $155K a year · posted Dec 29
 - [Analyst, Multifamily Asset Management](https://www.bellavego.com/jobs/tishman-speyer-analyst-multifamily-asset-management-1666b6f?utm_source=github&utm_medium=list&utm_campaign=san-francisco-finance-jobs&utm_content=san-francisco-finance-jobs.top-free) · Tishman Speyer · San Francisco, CA · 2+ yrs · $100K-$115K a year · posted Dec 29
+- [Associate, Multi-Asset Portfolio Manager -](https://www.bellavego.com/jobs/blackrock-associate-multi-asset-portfolio-manager-3de2c1d?utm_source=github&utm_medium=list&utm_campaign=san-francisco-finance-jobs&utm_content=san-francisco-finance-jobs.top-free) · BlackRock · San Francisco, CA · 5+ yrs (est.) · $155K a year · posted Dec 29
 - [J.P. Morgan Wealth Management - Vice President, Liquidity & Banking Specialist](https://www.bellavego.com/jobs/jpmorgan-chase-j-p-morgan-wealth-management-vice-president-liquidity-banking-speciali-5f70151?utm_source=github&utm_medium=list&utm_campaign=san-francisco-finance-jobs&utm_content=san-francisco-finance-jobs.top-free) · JPMorgan Chase · San Francisco, CA · 5+ yrs (est.) · posted Dec 29
+
+**In college?** Class of 2029: [summer 2028 internships](https://github.com/bellavego/summer-2028-finance-internships-california). Class of 2028: [summer 2027 internships](https://github.com/bellavego/summer-2027-finance-internships-california). Class of 2027: [first jobs](https://github.com/bellavego/finance-new-grad-2027).
 
 **Closing in the next 31 days (4 jobs)**
 
@@ -166,6 +168,7 @@ These are the newest roles on our board. The employer shows here on the date giv
 ## Free tools
 
 - Google Sheet: paste `=IMPORTDATA("https://www.bellavego.com/feeds/opened.csv")` into cell A1 to list each firm and the day it opened ([how it works](https://www.bellavego.com/tracker?utm_source=github&utm_medium=list&utm_campaign=san-francisco-finance-jobs&utm_content=san-francisco-finance-jobs.sheet)).
+- [Finance interview questions](https://github.com/bellavego/finance-interview-questions): practice questions with worked answers, by topic.
 - [Recruiting calendar](https://www.bellavego.com/recruiting-calendar?utm_source=github&utm_medium=list&utm_campaign=san-francisco-finance-jobs&utm_content=san-francisco-finance-jobs.calendar) for Google, Apple or Outlook, with the day each employer opened.
 - [Who is hiring in finance and law right now](https://www.bellavego.com/answers?utm_source=github&utm_medium=list&utm_campaign=san-francisco-finance-jobs&utm_content=san-francisco-finance-jobs.answers).
 
